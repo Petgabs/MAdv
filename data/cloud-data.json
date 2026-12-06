@@ -2,9 +2,9 @@
   "_comment": "Mirror of the shared backend (Supabase), written automatically by .github/workflows/cloud-sync.yml. Public: holds names, usernames and counts, never passwords.",
   "source": "shared-backend",
   "subject": "Mathematics Advanced",
-  "updatedAt": "2026-12-05T20:39:17Z",
+  "updatedAt": "2026-12-06T20:40:29Z",
   "counters": {
-    "day": "2026-12-06",
+    "day": "2026-12-07",
     "daily": {
       "2026-10-04": {
         "visits": 11,
